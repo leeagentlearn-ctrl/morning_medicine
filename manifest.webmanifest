@@ -1,0 +1,20 @@
+{
+  "name": "아침 복약 체크",
+  "short_name": "아침복약",
+  "description": "매일 아침 식사 후 복약 알림과 복약 완료 기록을 도와주는 간편한 PWA 앱",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f8f5",
+  "theme_color": "#2f7d57",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
